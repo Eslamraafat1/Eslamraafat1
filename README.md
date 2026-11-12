@@ -5,11 +5,12 @@
 ### Front-End Developer · React · Next.js · TypeScript
 **Technical SEO · Performance · QA & Automated Testing · Arabic / English (RTL)**
 
-📍 Giza, Egypt · Open to Front-End roles: on-site, hybrid or remote (Egypt & GCC)
+📍 Giza, Egypt · Open to Front-End roles (on-site, hybrid or remote, Egypt & GCC) **and freelance projects**: business websites, online stores, landing pages and WordPress
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://new-portfolio-ashy-xi.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eslamraafat-dev/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eslamraafat736@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201069166033)
 [![Download CV](https://img.shields.io/badge/Download_CV-2E7D32?style=for-the-badge&logo=readdotcv&logoColor=white)](https://new-portfolio-ashy-xi.vercel.app/Eslam_Raafat_CV.pdf)
 
 </div>
@@ -106,6 +107,28 @@ Every project below has a live demo, a detailed README, and automated tests in C
 | **Nubia** · perfume store | Supabase back end with admin auth and least-privilege RLS, demo-catalogue fallback, WebGL effects | Next.js 16 · TS · Supabase · GSAP | [Live](https://perfume-sooty-alpha.vercel.app) · [Code](https://github.com/Eslamraafat1/Perfume) | [![CI](https://github.com/Eslamraafat1/Perfume/actions/workflows/e2e.yml/badge.svg)](https://github.com/Eslamraafat1/Perfume/actions/workflows/e2e.yml) |
 | **MONOLITH** · architecture studio | Experimental 3D studio site with scroll-driven image reveals | Next.js 16 · TS · R3F · GSAP | [Live](https://3-d-website-seven-xi.vercel.app) · [Code](https://github.com/Eslamraafat1/3D-Website-) | [![CI](https://github.com/Eslamraafat1/3D-Website-/actions/workflows/ci.yml/badge.svg)](https://github.com/Eslamraafat1/3D-Website-/actions/workflows/ci.yml) |
 | **Portfolio** | Bilingual SSR portfolio that syncs projects from the GitHub API, with auto-generated screenshots | Next.js 16 · TS · Tailwind 4 | [Live](https://new-portfolio-ashy-xi.vercel.app) · [Code](https://github.com/Eslamraafat1/new-portfolio) | [![CI](https://github.com/Eslamraafat1/new-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Eslamraafat1/new-portfolio/actions/workflows/ci.yml) |
+
+---
+
+## 🧰 Freelance services
+
+Fast, SEO-ready, mobile-first websites with full Arabic RTL support. Free quote within 24 hours.
+
+| Service | Details |
+|---|---|
+| 🛒 Online stores | [English](https://new-portfolio-ashy-xi.vercel.app/services/ecommerce-website) · [عربي](https://new-portfolio-ashy-xi.vercel.app/ar/services/ecommerce-website) |
+| 🏢 Company websites | [English](https://new-portfolio-ashy-xi.vercel.app/services/business-website) · [عربي](https://new-portfolio-ashy-xi.vercel.app/ar/services/business-website) |
+| 🧩 WordPress | [English](https://new-portfolio-ashy-xi.vercel.app/services/wordpress-website) · [عربي](https://new-portfolio-ashy-xi.vercel.app/ar/services/wordpress-website) |
+| 🎯 Landing pages for ads | [English](https://new-portfolio-ashy-xi.vercel.app/services/landing-page) · [عربي](https://new-portfolio-ashy-xi.vercel.app/ar/services/landing-page) |
+| ⚛️ React / Next.js web apps | [English](https://new-portfolio-ashy-xi.vercel.app/services/web-application) · [عربي](https://new-portfolio-ashy-xi.vercel.app/ar/services/web-application) |
+
+### 📝 Guides I wrote
+
+- [How to choose a freelance frontend developer](https://new-portfolio-ashy-xi.vercel.app/blog/how-to-choose-a-freelance-frontend-developer)
+- [How much does a website cost in Egypt?](https://new-portfolio-ashy-xi.vercel.app/blog/website-cost-egypt-what-affects-price)
+- [WordPress or Next.js: which one fits?](https://new-portfolio-ashy-xi.vercel.app/blog/wordpress-vs-nextjs-which-to-choose)
+- [Is your website mobile-friendly? A 12-point checklist](https://new-portfolio-ashy-xi.vercel.app/blog/mobile-friendly-website-checklist)
+- [كل المقالات بالعربي](https://new-portfolio-ashy-xi.vercel.app/ar/blog)
 
 ---
 
