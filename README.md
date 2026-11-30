@@ -126,11 +126,32 @@ Fast, SEO-ready, mobile-first websites with full Arabic RTL support. Free quote 
 
 ### 📝 Guides I wrote
 
+Practical guides for business owners in Egypt and the Gulf (English and Arabic).
+
+- [How long does web design take? Website build time by type](https://new-portfolio-ashy-xi.vercel.app/blog/how-long-does-a-website-take)
+- [Web design prices in Egypt: how much does a website cost?](https://new-portfolio-ashy-xi.vercel.app/blog/website-cost-egypt-what-affects-price)
+- [E-commerce website development in Egypt: from idea to first order](https://new-portfolio-ashy-xi.vercel.app/blog/ecommerce-website-egypt-guide)
+- [Free ecommerce website builder in Egypt: what 'free' really includes](https://new-portfolio-ashy-xi.vercel.app/blog/free-online-store-builder-egypt)
+- [Online store in Saudi Arabia: payments, shipping, trust and Arabic](https://new-portfolio-ashy-xi.vercel.app/blog/online-store-saudi-arabia-guide)
 - [How to choose a freelance frontend developer](https://new-portfolio-ashy-xi.vercel.app/blog/how-to-choose-a-freelance-frontend-developer)
-- [How much does a website cost in Egypt?](https://new-portfolio-ashy-xi.vercel.app/blog/website-cost-egypt-what-affects-price)
 - [WordPress or Next.js: which one fits?](https://new-portfolio-ashy-xi.vercel.app/blog/wordpress-vs-nextjs-which-to-choose)
 - [Is your website mobile-friendly? A 12-point checklist](https://new-portfolio-ashy-xi.vercel.app/blog/mobile-friendly-website-checklist)
-- [كل المقالات بالعربي](https://new-portfolio-ashy-xi.vercel.app/ar/blog)
+- [Building an Arabic RTL website properly: a checklist](https://new-portfolio-ashy-xi.vercel.app/blog/arabic-rtl-website-checklist)
+- [Which pages does your company website need?](https://new-portfolio-ashy-xi.vercel.app/blog/company-website-pages-checklist)
+- [Restaurant or café website: the features that drive orders](https://new-portfolio-ashy-xi.vercel.app/blog/restaurant-website-features)
+- [Real estate website: how to present properties](https://new-portfolio-ashy-xi.vercel.app/blog/real-estate-website-features)
+- [Online courses website: ready platform or custom site?](https://new-portfolio-ashy-xi.vercel.app/blog/online-courses-website-features)
+- [How to write a website project brief (free template)](https://new-portfolio-ashy-xi.vercel.app/blog/website-project-brief-template)
+- [Website maintenance and security: 9 things to do](https://new-portfolio-ashy-xi.vercel.app/blog/website-maintenance-security-basics)
+- [Old website: redesign it or fix it?](https://new-portfolio-ashy-xi.vercel.app/blog/redesign-or-fix-old-website)
+
+**بالعربي:**
+
+- [أسعار تصميم المواقع في مصر](https://new-portfolio-ashy-xi.vercel.app/ar/blog/web-design-cost-egypt-factors)
+- [كم يستغرق تصميم موقع إلكتروني؟](https://new-portfolio-ashy-xi.vercel.app/ar/blog/how-long-does-website-take-egypt)
+- [إنشاء متجر إلكتروني مجاني في مصر](https://new-portfolio-ashy-xi.vercel.app/ar/blog/free-online-store-egypt)
+- [متجر إلكتروني في السعودية: دليل البداية](https://new-portfolio-ashy-xi.vercel.app/ar/blog/online-store-saudi-arabia-guide)
+- [كل المقالات بالعربي](https://new-portfolio-ashy-xi.vercel.app/ar/blog) · [All articles](https://new-portfolio-ashy-xi.vercel.app/blog)
 
 ---
 
