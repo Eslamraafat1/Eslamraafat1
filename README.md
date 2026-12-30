@@ -93,6 +93,8 @@ Real websites for real businesses, live on their own domains.
 | **ZIZI ABUSALLA** | Arabic-first fashion store: catalog, filters, cart, wishlist | Tailwind CSS · JavaScript · Swiper | [Live](https://ziziabusalla.com) · [Code](https://github.com/Eslamraafat1/ziz-front) |
 | **KOOLEN** | Saudi e-commerce store for electronics & appliances | E-commerce · RTL / LTR | [Live](https://koolen.com.sa) |
 | **SHAHA** | Saudi bilingual store for thermoses, bottles & coffee | E-commerce · Arabic / English | [Live](https://shaha.com.sa/en/) |
+| **Dr.HiT** | Arabic website of a fertility centre in Cyprus, with treatment pages and booking forms | WordPress · Elementor · Arabic RTL | [Live](https://drhit.com/ar/) · [Case study](https://new-portfolio-ashy-xi.vercel.app/work/dr-hit-fertility-clinic-website) |
+| **Ehky with Walaa** | Arabic platform for women: courses, sessions, events and a shop | Next.js · Arabic / English | [Live](https://www.ehky.org) · [Case study](https://new-portfolio-ashy-xi.vercel.app/work/ehky-womens-learning-platform) |
 
 ---
 
