@@ -21,7 +21,7 @@
 
 ## 👨‍💻 About me
 
-- 💼 **Front-End Developer at Cord Digital** (2024 – present), building websites, e-commerce stores and dashboards for clients in Egypt and Saudi Arabia.
+- 💼 **Front-End Developer at Cord Digital** (2023 – present), building websites, e-commerce stores and dashboards for clients in Egypt and Saudi Arabia.
 - 🧑‍🔧 **Freelancing since 2022**: production sites for real businesses, from the first requirement to launch and support.
 - 🔍 **SEO is part of every build**: metadata and canonicals, `hreflang`, JSON-LD structured data, sitemaps, Open Graph images and Core Web Vitals.
 - 🧪 **I test what I ship.** Manual QA before every release, and Playwright end-to-end suites running in GitHub Actions on my projects (cart → checkout flows, filters, RTL, SEO checks, accessibility scans).
