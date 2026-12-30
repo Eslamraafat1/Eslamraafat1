@@ -102,7 +102,7 @@ Every project below has a live demo and a detailed README. The CI column shows w
 
 | Project | Highlights | Stack | Links | CI |
 |---|---|---|---|---|
-| **Belmarra · logistics** | Bilingual delivery network using trips people already make, with a mobile app | Next.js · TS · Drizzle · Expo | [Live](https://belmarra.vercel.app) · [Code](https://github.com/Eslamraafat1/Shopping) | — |
+| **Belmarra · logistics** | Bilingual delivery network using trips people already make, with a mobile app | Next.js · TS · Drizzle · Expo | [Live](https://belmarra.vercel.app) · [Code](https://github.com/Eslamraafat1/Shopping) | [![Phone check](https://github.com/Eslamraafat1/Shopping/actions/workflows/android-phone-check.yml/badge.svg)](https://github.com/Eslamraafat1/Shopping/actions/workflows/android-phone-check.yml) |
 | **Daffa · shipping** | Store, driver and operations tools, with a mobile app | Next.js · TS · Drizzle · Expo | [Live](https://daffa-mu.vercel.app) · [Code](https://github.com/Eslamraafat1/Daffa) | [![CI](https://github.com/Eslamraafat1/Daffa/actions/workflows/ci.yml/badge.svg)](https://github.com/Eslamraafat1/Daffa/actions/workflows/ci.yml) |
 | **After9 · marketplace** | Shops keep selling after closing time, with a mobile app | Next.js · TS · Drizzle · Expo | [Live](https://after9-demo.vercel.app) · [Code](https://github.com/Eslamraafat1/After-NightShift) | — |
 | **AURELIA · travel** | Interactive globe and a seven-step trip planner | Next.js · TS · MapLibre · GSAP | [Live](https://aurelia-gamma-nine.vercel.app) · [Code](https://github.com/Eslamraafat1/AURELIA) | — |
